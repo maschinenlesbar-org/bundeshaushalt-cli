@@ -139,7 +139,7 @@ minutes; an answer that isn't the portal's data, that its undocumented endpoint 
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/bundeshaushalt-cli/blob/main/LICENSING.md)).
 Data: the Bundesministerium der Finanzen publishes it on bundeshaushalt.de as public data without
 copyright protection (it derives from the Bundeshaushaltsplan, an official work): use, also
